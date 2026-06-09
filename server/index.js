@@ -18,7 +18,7 @@ app.use(express.json());
 app.use("/memos", memosRouter);
 
 app.get("/", (req, res) => {
-  res.send("Memo Board API");
+  res.send("Memo Board API~!");
 });
 
 app.get("/health", (req, res) => {
